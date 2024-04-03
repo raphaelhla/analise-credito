@@ -1,0 +1,24 @@
+Comando maven
+
+mvn package spring-boot:repackage
+
+Comando para subir um docker compose de forma manual
+
+docker-compose up -d
+
+OBS: as imagens dos nossos services que foram passadas no docker compose precisam estar no docker hub
+Na sua máquina vai funcionar por você ter justamente buildado ela localmente. Porém na máquina de outra pessoa isso não vai funcionar.
+
+O Docker vai tentar ir no docker hub e se não estiver lá, você vai tomar um erro. Publique ela no docker hub
+
+Se eu tivese ela no meu docker hub o docker-compose ficaria assim:
+
+version: '3.5'
+services:
+  proposta-app:
+    image: matheuspieropan/proposta-app
+
+
+GITGUB DO PROJETO wait-for-it
+
+https://github.com/vishnubob/wait-for-it
